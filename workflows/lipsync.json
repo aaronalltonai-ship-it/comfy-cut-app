@@ -1,0 +1,22 @@
+{
+  "1": {
+    "class_type": "VideoInput",
+    "inputs": {
+      "video": "INPUT_VIDEO.mp4"
+    }
+  },
+  "2": {
+    "class_type": "LipSync",
+    "inputs": {
+      "video": ["1", 0],
+      "audio": ""
+    }
+  },
+  "3": {
+    "class_type": "VideoOutput",
+    "inputs": {
+      "video": ["2", 0],
+      "output": "OUTPUT_VIDEO.mp4"
+    }
+  }
+}
